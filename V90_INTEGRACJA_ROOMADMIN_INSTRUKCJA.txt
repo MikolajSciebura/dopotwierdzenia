@@ -1,0 +1,14 @@
+V90 - INTEGRACJA ROOMADMIN (WERSJA ROBOCZA, NIE PUBLIKOWAĆ)
+
+Dodano prawdziwe adresy wygenerowanych widgetów Roomadmin (identyfikator obiektu ze zrzutów).
+- Formularz rezerwacji dla jednego obiektu w iframe
+- Kalendarz dostępności w iframe
+- Automatyczne dopasowanie wysokości na bazie postMessage; odbiór tylko z roomadmin.pl
+- Link awaryjny do bezpośredniego formularza
+- Zachowane link Meteor, kontakt, SEO, GA4
+
+WAŻNE: Nie sprawdzono prawdziwej transakcji rezerwacyjnej ani synchronizacji z Booking/Noclegi/Meteor. Nie publikować jako gotowego systemu bez testów na danych właścicielki. Potwierdzić: pokój 1 aktywny; 8/9 wyłączone; 14:00/11:00; przedpłata 30% i regulamin; ceny dla wszystkich przyszłych terminów; linki portali; zdjęcia w pokojach; opinie Google.
+
+Widget zewnętrzny może wykorzystywać cookies i przekazuje IP przy załadowaniu; przed publikacją zaktualizować politykę prywatności i zgodę/warstwę ładowania, jeśli potrzebna.
+
+Hosting bez zmian, zachowaj .htaccess.

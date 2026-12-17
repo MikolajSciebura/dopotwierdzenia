@@ -1,0 +1,25 @@
+V90.6 — WERSJA DO AKCEPTACJI WŁAŚCICIELKI (16 grudnia 2026)
+
+Co zrobiono:
+- Uporządkowano komunikaty o cenach: cennik na stronie jest informacyjny, aktualny wynik podaje Roomadmin.
+- Poprawiono FAQ dotyczące pobytów na jedną noc (mogą obowiązywać dłuższe minima).
+- Poprawiono komunikację na temat rezerwacji online, anulowania i indywidualnych pobytów.
+- Dodano linki do konkretnych ofert Booking.com, Noclegi.pl i Meteor.
+- Dodano przy cenniku widoczne odwołanie do autentycznych opinii Google, BEZ fikcyjnych cytatów.
+- Zachowano oryginalny formularz Roomadmin i mechanizm dynamicznej wysokości.
+- Zachowano 7 pokoi/19 miejsc, nowy adres e-mail, strony lokalnego SEO, GA4 i banner cookies.
+
+WYMAGA POTWIERDZENIA PRZEZ EWĘ (NIE JEST AUTOMATYCZNIE WDROŻONE):
+1. Zdjęcia do pokoi 1–7: czy wszystkie przypisania są poprawne? Dwa dodatkowe zdjęcia są bez pewnego numeru.
+2. 2–3 oryginalne opinie Google (autor + cytat) — nie dodano fikcyjnych recenzji.
+3. Booking.com: publiczna oferta istnieje, lecz 16.12.2026 wyświetlała informację o braku możliwości rezerwacji.
+4. Noclegi.pl: znaleziona oferta pod adresem /pensjonat-agroturystyczny.-klobuck zawiera nieaktualny opis 5 pokoi 2-osobowych — Ewa powinna zaktualizować w portalu.
+5. Roomadmin: włączyć „Wyłącz faktury” jeśli faktycznie ma nie pokazywać żądania faktury VAT. Nie da się tego zmienić w zewnętrznym iframe.
+6. Godziny pobytu Roomadmin 14:00/11:00 muszą zostać porównane z panelem.
+7. Sprawdzić reguły stawek: test 17–19.12 dał 320 zł za 2 noce, a 28–29.12 dał 180 zł/noc — prawdopodobne taryfy okresowe.
+8. Potwierdzić zasady anulowania, przedpłatę/zadatek i pełen proces do ostatniego kroku (bez tworzenia fikcyjnej rezerwacji).
+9. Potwierdzić czy Roomadmin synchronizuje 1–7 online, a domek/piwnica pozostają offline.
+10. Sprawdzić mobilną wersję wraz z rzeczywistym ładowaniem zewnętrznego widgetu.
+
+WAŻNE: Nie publikuj bez zatwierdzenia. Na hosting produkcyjny nic nie zostało wgrane.
+Do prezentacji możesz uruchomić lokalny folder serwerem HTTP (XAMPP), a potem udostępnić podgląd wersji testowej z ograniczonym dostępem — nie przez nadpisanie produkcji.

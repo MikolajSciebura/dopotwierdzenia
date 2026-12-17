@@ -1,0 +1,21 @@
+POKOJE GOŚCINNE W KAMYKU – V87 (9 GRUDNIA 2026)
+POPRAWKI Z WIADOMOŚCI PANI EWY
+
+Najważniejsze zmiany:
+- Strona pracownicza: pokazana od razu indywidualna oferta dla firm od 50 zł/os./dobę dla pobytów powyżej 7 dób. Wyraźne informacje o pralce, kuchni, parkingu dla busów, rachunkach oraz sposobie ustalenia wyceny.
+- Podstrony Kłobuck, Częstochowa, Pielgrzymi: rozbudowane unikalne teksty według sugestii klientki.
+- Strona główna: doprecyzowane opisy sześciu kart dla grup docelowych bez zbędnych powtórzeń.
+- Dopasowano SEO title i description do podanych propozycji (z drobnymi korektami językowymi; nie dodano niesprawdzonej informacji o VAT).
+- Zachowano linki Meteor, skrypty Google Analytics i cookies oraz istniejące zdjęcia i wygląd strony.
+- Nie dodano cytatów opinii Google, ponieważ brak zweryfikowanych oryginalnych opinii do legalnego i prawidłowego przytoczenia.
+
+WDROŻENIE PRZEZ CPANEL:
+1. Zrób kopię obecnych plików strony (np. ZIP katalogu domeny).
+2. Otwórz Menedżer plików w katalogu /home/vh21372/noclegikamyk.pl.
+3. Wgraj i ROZPAKUJ paczkę V87_AKTUALIZACJA_TYLKO_HTML.zip bezpośrednio do katalogu domeny; potwierdź nadpisanie 5 istniejących plików .html.
+4. NIE USUWAJ innych plików. W szczególności nie modyfikuj .htaccess, .user.ini, .well-known, cgi-bin, consent.js, style.css ani mediów.
+5. W Chrome otwórz Ctrl+F5 na: /, /noclegi-pracownicze-kamyk.html, /noclegi-klobuck.html, /noclegi-czestochowa.html, /noclegi-dla-pielgrzymow.html.
+6. Zweryfikuj telefon, WhatsApp, zdjęcia, baner cookies i linki Meteor oraz czy tekst od 50 zł/os. jest widoczny na stronie pracowniczej.
+7. Sprawdź wszystkie zmiany z panią Ewą i poproś o akceptację treści.
+
+WAŻNE: Nie mam dostępu do serwera VH.pl. Pliki są gotowe do przesłania, ale publikacja wymaga wgrania w cPanel przez osobę z dostępem. Bez tego nie można uznać zmian za opublikowane.

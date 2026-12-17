@@ -1,0 +1,32 @@
+V91 — DO AKCEPTACJI, NIE PUBLIKOWAĆ
+17 grudnia 2026 r.
+Baza: pełna wersja V90.7. Dotychczasowa strona na hostingu nie była modyfikowana.
+
+WYKONANO
+• Dodano 10 nowych zdjęć od pani Ewy (WebP do 1600 px, miniatury do 520 px), opisy ALT, filtry pokoju i nowe zdjęcia w oknach szczegółów pokoju. Pokój 2 – dwa zdjęcia, 3 – jedno, 4 – jedno, 5 – jedno, 7 – dwa, salon – dwa, rowerzyści – jedno. Usunięto identyczny duplikat zdjęcia pokoju nr 6 z wyświetlanej galerii.
+• Nowe zdjęcia przypisano według opisów nazw przesłanych plików. Starsze numerowane ujęcia pozostawiono do weryfikacji i oznaczono jako niepotwierdzone; nie otrzymano nowych zdjęć pokojów 1 i 6. Filtr „Do przypisania” zachowuje pozostałe ujęcia. Lightbox przechodzi między zdjęciami wybranej kategorii.
+• Poprawiono nagłówki, treści i FAQ na wszystkich czterech podstronach ofertowych; usunięto powtórzenia także ze strony głównej. Dodano przyciski WhatsApp oraz cennik informacyjny 100/180/270/300 zł zgodny z V90.7 (pokój/doba), bez zmiany cen końcowych w systemie dostawcy. Oferta dla firm od 50 zł/os./dobę przy pobytach powyżej 7 dób pozostaje.
+• W ofercie użyto prostego określenia „formularz rezerwacji online”. Nazwa dostawcy pozostała w informacji o prywatności i tytule ramki; integracji nie zmieniono.
+• Zaktualizowano DK1 na DK91 (GDDKiA: https://www.gov.pl/web/gddkia-katowice/zmieniamy-oblicze-dawnej-gierkowki-w-woj-slaskim).
+• Ujednolicono publiczną nazwę „Pokoje Gościnne w Kamyku” w stopkach i danych strukturalnych; „Agroturystyka Ewa Krysiak” pozostaje nazwą formalną. E-mail we wszystkich plikach pozostaje noclegikamyk@gmail.com. Wizytówki Google nie modyfikowano.
+• Certyfikat Meteor pojawia się raz na stronie głównej. W ofertach i FAQ użyto „Wystawiamy rachunki bez VAT”, zgodnie z mailową deklaracją pani Ewy.
+• Dopracowano CSS na małe ekrany (cennik, przyciski, nagłówki, FAQ, dialog, galeria, stopka); zachowano dotychczasowe menu, formularze i skrypty zgód.
+• Wycofano sprzeczny, kategoryczny komunikat o bezpłatnym anulowaniu do 3 dni, ponieważ pani Ewa napisała, że zasady musi jeszcze uzgodnić. Warunki zależą od wybranej oferty. Godziny 14:00/11:00 pozostawiono jako dotychczasowe standardowe, do potwierdzenia.
+• Nie dopisano niepotwierdzonych obietnic o Żabce, suszarce, żelazku ani minimum 2 nocy w konkretne uroczystości.
+
+TESTY
+✓ Kontrola wszystkich lokalnych odnośników, plików, identyfikatorów i JSON-LD.
+✓ Kontrola składni JavaScript (script.js i room-details.js).
+✓ Zweryfikowano liczbę i rozdzielczość nowych zdjęć oraz unikalność zadanych pytań FAQ.
+Nie wykonano pełnego renderowania i testów interakcji w przeglądarce: środowisko testowe nie uruchomiło Chromium, a zdalny podgląd lokalnego serwera był niedostępny. Zalecane testy na telefonie po rozpakowaniu w XAMPP: 320/390 px i większe, menu, galeria i lightbox, szczegóły pokoi, cennik, CTA, zgoda cookies, rezerwacja.
+Nie sprawdzano rzeczywistej płatności, finalizacji rezerwacji ani synchronizacji portali.
+
+DO UZGODNIENIA PRZED PUBLIKACJĄ
+1. Pani Ewa: potwierdzenie starszych zdjęć i numerów pokoi 1–7, w tym 1 i 6. Nowe zdjęcia przypisano według nazw plików; potwierdzić zgodność i zgodę na publikację fotografii z osobami.
+2. Opinie Google: przesłanie 2–3 autentycznych opinii z autorami; brak fikcyjnych cytatów.
+3. Roomadmin: kalendarz zbiorczy nieaktywny u dostawcy, finalizacja procesu rezerwacyjnego, wyłączenie faktur VAT w formularzu, konto bankowe i automatyczny e-mail, dostępność pokoi 1–7, ceny i okresy minimalnego pobytu, komunikat braku miejsc oraz 30% zadatku i jego zaokrąglanie.
+4. Potwierdzenie okresu anulowania, godzin zameldowania i wymeldowania, ostatecznego cennika oraz form płatności.
+5. Formalne potwierdzenie polityki prywatności i warunków współpracy z dostawcami; ujednolicenie publicznej nazwy i kontaktu w wizytówce Google po potwierdzeniu przez właścicielkę.
+
+JAK SPRAWDZIĆ
+Rozpakuj ZIP do osobnego folderu XAMPP/htdocs i uruchom Apache. Otwórz http://localhost/<nazwa-folderu>/, przejdź przez podstrony, sprawdź wersję mobilną w DevTools i na telefonie. Dokumentację archiwalną i niniejsze instrukcje pozostaw poza katalogiem publicznym przy przyszłym wdrożeniu. Nie publikować tej wersji przed akceptacją i testami. Nie kopiować .htaccess, .user.ini ani .well-known ze starszych paczek.

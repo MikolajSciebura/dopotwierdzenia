@@ -1,0 +1,5 @@
+V90.3 – WERSJA ROBOCZA, NIE PUBLIKOWAĆ.
+
+Zmiany: nowa sekcja rezerwacji z jednym prawdziwym widgetem Roomadmin, czytelna hierarchia na komputerach i telefonach, bez nieaktywnego kalendarza; CTA hero i cennika prowadzą do rezerwacji; telefony i WhatsApp pozostają.
+
+Niezweryfikowane: rezerwacje, ceny, płatności, status obiektu Roomadmin i synchronizacja Booking.com/Noclegi.pl/Meteor. Zewnętrzny widget wymaga połączenia internetowego i aktywnego konta Roomadmin. Nie uruchamiać publicznie przed testami z dostawcą.

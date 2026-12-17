@@ -1,0 +1,16 @@
+V86 — NOCLEGIKAMYK.PL — GOOGLE ANALYTICS 4 I COOKIES — 9.12.2026
+
+1. Przed zmianami zrób pełną kopię zapasową.
+2. Wgraj CAŁĄ zawartość folderu ZIP do katalogu domeny /noclegikamyk.pl/, nadpisując poprzednie pliki strony.
+3. NIE NADPISUJ aktualnego serwerowego .htaccess. W tym ZIP znajduje się wersja bazowa, lecz na hostingu ręcznie ustawiono działające przekierowanie HTTPS. Pozostaw plik serwera.
+4. ZACHOWAJ .well-known, cgi-bin, .user.ini i inne pliki techniczne hostingu. Nie usuwaj istniejącego folderu assets: połącz zawartość i nadpisz zmienione pliki.
+5. Nowe pliki wymagane do działania: consent.js i polityka-prywatnosci.html. Zaktualizowany style.css i WSZYSTKIE 5 plików HTML są również wymagane.
+6. Otwórz każdą podstronę w oknie prywatnym. Sprawdź widoczność banera oraz że po ODRZUCENIU nie ma żądań do googletagmanager.com lub google-analytics.com (DevTools > Network). Po akceptacji powinny pojawić się żądania związane z GA4.
+7. Sprawdź przyciski ustawień zgody w stopkach wszystkich podstron i możliwość jej wycofania. Po cofnięciu strona odświeża się celowo, by przerwać działanie skryptu Google.
+8. Otwórz GA4 > Raporty > Czas rzeczywisty z osobnego urządzenia / incognito, zaakceptuj analitykę i sprawdź, czy pojawią się odsłony. Przetestuj przyciski telefonu, WhatsApp i e-mail.
+9. W GA4 oznacz wybrane zdarzenia click_phone/click_whatsapp/click_email jako kluczowe, jeżeli mają służyć do raportów konwersji. To KLIKNIĘCIA, nie potwierdzone połączenia ani rezerwacje.
+10. Sprawdź u właścicielki ostateczne dane polityki prywatności i okresy retencji oraz zgodność z rzeczywistymi ustawieniami hostingu i GA4. Tekst jest technicznym projektem, nie indywidualną opinią prawną.
+11. Przy konfiguracji konta GA4 zadbaj o dostęp właścicielki i ustaw retencję danych odpowiednią do potrzeb.
+12. Po aktualizacji sprawdź canonical, robots.txt, sitemap.xml, galerię, formularz, linki Meteor i przekierowania HTTP->HTTPS.
+
+GA4 measurement ID: G-499ZNBDBCK. Basic Consent Mode v2: Google Analytics wczytywany WYŁĄCZNIE po zgodzie. Domyślna odmowa.

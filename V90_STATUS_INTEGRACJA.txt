@@ -1,0 +1,11 @@
+V90.1 — wersja testowa, NIE PUBLIKOWAĆ.
+
+Zmiany:
+- Kalendarz Roomadmin przeniesiony na początek sekcji rezerwacji, 580 px wysokości.
+- Formularz rezerwacji dla jednego obiektu tuż pod kalendarzem.
+- Usunięty dawny przeładowany wizualnie kontener rezerwacji.
+- Dodany mechanizm postMessage (inicjalizacja co 1 sekundę, autowysokość) na podstawie generatora Roomadmin.
+- Dodane bezpośrednie linki do kalendarza i formularza w przypadku niepowodzenia wczytania ramek.
+- Zachowane zdjęcia, dane kontaktowe i wszystkie pliki strony.
+
+Uwaga: nie zweryfikowano stanu rezerwacji, taryf i komunikacji Roomadmin w przeglądarce z połączeniem internetowym. W podglądzie file:// mogą być ograniczenia ramek zewnętrznych. Uruchom przez lokalny serwer HTTP i sprawdź osadzanie, a potem testy rezerwacji po pełnej konfiguracji. Nie umieszczaj w hostingu przed końcem prac.

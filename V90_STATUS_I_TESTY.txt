@@ -1,0 +1,22 @@
+V90 ROBOCZA — NIE PUBLIKOWAĆ (16.12.2026)
+
+Wykonano:
+- Przeniesiono poprawki z V89 (adres noclegikamyk@gmail.com oraz struktura 7 pokoi).
+- Przywrócono pełne zasoby, style i skrypty z pakietu V87; treści HTML z V89/V88.
+- Dodano filtry galerii: pokoje 1–7, części wspólne, otoczenie, dwa nieprzypisane zdjęcia. Kategoryzacja na podstawie istniejących podpisów nazw plików, NIE zweryfikowana przez właścicielkę.
+- Przygotowano widoczną sekcję rezerwacji wraz z bezpiecznym komunikatem; bez aktywnego widgetu, którego prawdziwy kod i adres obiektu musi pochodzić z panelu Roomadmin.
+- Dodano zweryfikowany odnośnik Meteor. Booking.com i Noclegi.pl wymagają dokładnych adresów ofert.
+- FAQ nie twierdzi, że rezerwacje online już działają.
+
+DO DOKOŃCZENIA PRZED PUBLIKACJĄ:
+1) Potwierdzić przypisania zdjęć do pokoi 1–7 (dwie fotografie opisane obecnie jako 'pokój dodatkowy').
+2) Pobranie dokładnego iframe/kodu formularza z panelu Roomadmin, osadzenie i test responsywności.
+3) Potwierdzić aktywność pokoju 1, pozostałych 1–7 i wykluczenie domku i pokoju piwnicznego.
+4) Potwierdzić checkin 14:00/checkout 11:00 vs inne ustawienia Roomadmin; ceny, zadatek, regulamin, synchronizacja.
+5) Zidentyfikować linki do dokładnych ofert Booking.com oraz Noclegi.pl.
+6) Zweryfikować 2–3 prawdziwe opinie Google i przygotować cytaty.
+7) Sprawdzić formularze, cookies/GA4, galerie na telefonie i desktopie, uruchomić testowe rezerwacje z właścicielką.
+8) Dopiero po wszystkich testach zatwierdzić V90 jako finalną i opublikować na hostingu.
+
+OSTRZEŻENIE: Nie używać tej wersji jako gotowego systemu rezerwacji. Nie umieszczono sztucznego iframe ani nie zmieniono produkcyjnego hostingu.
+Nie dołączono .htaccess, .user.ini.

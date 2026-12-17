@@ -1,0 +1,12 @@
+V90.5 — wersja testowa, NIE PUBLIKOWAĆ bez testu rezerwacji.
+
+1. Jedyny rzeczywisty formularz Roomadmin jest na początku sekcji rezerwacji.
+2. Usunięto nielogiczną kolejność: najpierw powtórne typy pokoi, później wybór dat.
+3. Wprowadzono czytelną instrukcję trzech kroków, ostrzeżenie o minimalnych długościach pobytu i miejsce na komunikaty Roomadmin.
+4. Zmieniono kolor akcentu widgetu na zgodny z zielenią strony; dostępność i ceny nadal pochodzą z Roomadmin.
+5. Karty informacyjne 2/3/4-os. umieszczono POD systemem rezerwacji — nie przedstawiają dynamicznej dostępności.
+6. Ulepszono okno Pokaż szczegóły: 3 zdjęcia i przyciski poprzednie/następne, opis, wyposażenie, wyraźne przejście do formularza.
+7. Bez zmiany hostingu, cenników Roomadmin, kont, opłat i synchronizacji portali.
+
+DO POTWIERDZENIA: przypisanie zdjęć do numerów pokoi (Ewa), zdjęcia oferty Noclegi.pl, bezpośrednie URL Booking/Noclegi, opinie Google, test końcowego etapu rezerwacji i rezerwacji minimalnej liczby nocy.
+Testuj przez lokalny serwer http (np. XAMPP), nie plik file://. Skrypty formularza są zasobami zewnętrznymi.

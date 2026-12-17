@@ -1,0 +1,22 @@
+V90.7 — WERSJA DO KONSULTACJI, NIE PUBLIKOWAĆ NA HOSTINGU
+Data: 16 grudnia 2026
+
+WYKONANE W PLIKACH
+1. Ujednolicono informację o minimalnej długości pobytu: zależy od terminu i Roomadmin.
+2. Zmieniono etykiety cen w kartach z „standardowe” na „informacyjne”. Ostateczne kwoty podaje Roomadmin.
+3. Ujednolicono linki do wizytówki Google w dwóch sekcjach.
+4. Zmieniono opis zdjęć na przykładowe ujęcia typów pokoi do czasu potwierdzenia identyfikacji pokoi.
+5. Uzupełniono politykę prywatności o osadzony formularz Roomadmin, poprawiono numerację sekcji i datę aktualizacji.
+6. Dodano przy formularzu informację o zewnętrznym dostawcy i odsyłacz do polityki prywatności.
+7. Zachowano pozostałe funkcje, formularz, portale i pliki strony.
+
+WYMAGA POTWIERDZENIA PRZED PUBLIKACJĄ
+- GALERIA: pani Ewa musi potwierdzić przypisanie zdjęć dla konkretnych pokoi nr 1–7; bez tego nie wolno oznaczać fotografii jako konkretnych numerów.
+- ROOMADMIN: kalendarz zbiorczy ma status „Kalendarz nieaktywny”. Jego aktywowanie wymaga działania dostawcy, nie da się tego naprawić CSS. Wyszukiwarka pokoi jest osadzona i działała dla niektórych terminów na screenach, ale proces końcowy nie został przetestowany.
+- ROOMADMIN: pani Ewa/obsługa musi potwierdzić godziny 14:00/11:00, konto bankowe, 30% zadatku, zasady anulowania, wyłączenie faktur VAT, pokoje 1–7 online, cenniki na przyszłe terminy, okresy minimalnego pobytu, automatyczny e-mail i komunikat dla braku miejsc.
+- OPINIE: wstawienie 2–3 rzeczywistych opinii wymaga weryfikowalnych cytatów i autorów. Nie wpisano fikcyjnych ocen.
+- DANE OSOBOWE: opis polityki prywatności jest projektem; właścicielka powinna potwierdzić zasady retencji, dostawców i postanowienia umowy z Roomadmin.
+- PORTALE: linki do ofert Booking, Noclegi, Meteor są odsyłaczami, nie sterują synchronizacją. Stan synchronizacji potwierdziła właścicielka ustnie, nie przetestowano go technicznie.
+- POKOJE: układ łóżek i przypisania zdjęć wymagają weryfikacji przez właścicielkę.
+
+Nie kopiuj plików .htaccess, .user.ini ani katalogu .well-known w ramach aktualizacji z tej paczki.
